@@ -1,0 +1,5 @@
+nit,nombre_empresa,departamento,ciudad,direccion,metodo_pago,tipo_cliente,monto_decontado_acumulado,monto_credito_acumulado
+900111222-3,Empresa Alfa,Cundinamarca,Bogota,Calle 1 #2-3,credito,Canal Distribuidor,0,0
+800222333-4,Industria Beta,Antioquia,Medellin,Carrera 45 #10-20,contado,Fabricante,1000000,500000
+800555666,Fabricas del Sur,Antioquia,Medellín,Cra 50 # 12-34,contado,Fabricante,0,3500000
+800777888,Multimarca Caribe,Atlántico,Barranquilla,Cra 70 # 20-15,credito,Canal Distribuidor,500000,0

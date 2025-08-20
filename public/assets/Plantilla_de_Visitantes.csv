@@ -1,0 +1,6 @@
+tipo_documento,nombre_completo,cargo,cedula,ciudad,nit,deporte,como_llegara,tipo_usuario,canal_autorizado,talla_camiseta,correo,celular,origen
+Cédula de ciudadanía,Juan Perez,Gerente,1012345678,Bogota,900111222-3,Fútbol,Uber,Cliente,si,M,juan.perez@alfa.com,3001234567,precargado
+Pasaporte,Maria Gomez,Compras,A1234567,Medellin,800222333-4,Golf,Particular,Invitado,1,S,maria.gomez@beta.com,3117654321,nuevo
+Cédula de extranjería,Carlos Ruiz,Operaciones,20456789,Bogota,900111222-3,Billar,Bus,Proveedor,0,L,carlos.ruiz@alfa.com,3120001122,precargado
+Licencia,Error Tipo,Prueba,99999999,Cali,900111222-3,Tenis,Taxi,Invitado,si,M,licencia@ejemplo.com,3111111111,precargado
+Pasaporte,NIT Invalido,Compras,88888888,Bucaramanga,999999999-0,Golf,Particular,Invitado,no,S,nitinvalido@ejemplo.com,3200000000,nuevo

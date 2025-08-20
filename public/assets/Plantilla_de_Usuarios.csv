@@ -1,0 +1,5 @@
+user,correo,pws,rol,nombreperfil,submarcas
+admin,admin@acme.com,Admin#2024,Admin,Administrador General,
+cartera1,cartera1@acme.com,Cartera#2024,Cartera,Ana Cartera,
+"ejecutivo1,juan.perez@acme.com,JPerez#2024,Ejecutivos,Juan Perez,""Submarca 1 - Consumo|Submarca 2 - Consumo"""
+"ingreso1,ingreso@acme.com,Ingreso#2024,Ingreso,Recepcion,""Submarca 3 - Impresora"""

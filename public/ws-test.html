@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>WS Test</title></head>
+  <body>
+    <h1>WS Test</h1>
+    <pre id="log"></pre>
+    <script>
+      // Conecta con tu server de Node:
+      const WS_URL = "ws://127.0.0.1:3001/?userId=123"; // cambia 123 por un id_user real para probar targeting
+      const log = (m) => document.getElementById('log').textContent += m + "\n";
+
+      const ws = new WebSocket(WS_URL);
+      ws.onopen    = () => log("WS OPEN");
+      ws.onclose   = () => log("WS CLOSE");
+      ws.onerror   = (e) => log("WS ERROR: " + (e.message || e));
+      ws.onmessage = (msg) => {
+        try { log("← " + msg.data); } catch { log("← (binaria)"); }
+      };
+    </script>
+  </body>
+</html>
